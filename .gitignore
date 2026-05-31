@@ -1,0 +1,6 @@
+dist/
+backup_*
+backup-restructure_*
+backup_flatten_*
+*.pyc
+__pycache__/
